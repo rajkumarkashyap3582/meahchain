@@ -1,0 +1,135 @@
+{
+  "project_name": "Premium Course Selling Platform",
+  "domain": "Education / SaaS",
+  "theme": "dark",
+  "archetype": "Archetype 5 (Luxury) with hints of Archetype 4 (Swiss High-Contrast)",
+  "colors": {
+    "background": {
+      "default": "#0A0A0A",
+      "surface": "#121212",
+      "surface_elevated": "#1A1A1A"
+    },
+    "primary": {
+      "default": "#FACC15",
+      "hover": "#EAB308",
+      "active": "#CA8A04",
+      "text_on_primary": "#0A0A0A"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A3A3A3",
+      "muted": "#737373"
+    },
+    "border": {
+      "default": "rgba(255, 255, 255, 0.1)",
+      "focus": "#FACC15"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Cabinet Grotesk', sans-serif",
+      "body": "'Manrope', sans-serif"
+    },
+    "sizes": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-bold",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-bold",
+      "h3": "text-2xl sm:text-3xl tracking-tight font-semibold",
+      "body_large": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed",
+      "body_small": "text-sm"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing (p-8, p-12), Glassmorphism headers, Dense Control Room grid for Dashboards.",
+    "container_max_width": "max-w-7xl mx-auto px-6 lg:px-8",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-yellow-400 text-black hover:bg-yellow-500 transition-colors duration-300 font-bold rounded-lg px-8 py-4 shadow-[0_0_15px_rgba(250,204,21,0.3)] hover:shadow-[0_0_25px_rgba(250,204,21,0.5)]",
+      "secondary": "bg-white/5 text-white border border-white/10 hover:bg-white/10 transition-colors duration-300 rounded-lg px-8 py-4 font-semibold",
+      "ghost": "text-neutral-400 hover:text-white transition-colors duration-300 font-medium"
+    },
+    "cards": {
+      "glass": "bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8 hover:-translate-y-1 hover:border-white/20 transition-all duration-300",
+      "dashboard_widget": "bg-[#121212] border border-white/10 rounded-xl p-6"
+    },
+    "inputs": {
+      "default": "bg-black/50 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 outline-none w-full transition-all"
+    },
+    "navigation": {
+      "sticky_header": "fixed top-0 w-full z-50 bg-[#0A0A0A]/80 backdrop-blur-xl border-b border-white/10"
+    }
+  },
+  "animations": {
+    "framer_motion_defaults": {
+      "fade_up": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.5, "ease": "easeOut" }
+      },
+      "stagger_children": {
+        "transition": { "staggerChildren": 0.1 }
+      }
+    }
+  },
+  "media_urls": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1650661926447-9efb2610f64c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxkYXJrJTIwd29ya3NwYWNlJTIwbGFwdG9wJTIweWVsbG93JTIwbGlnaHRzfGVufDB8fHx8MTc4MzIyMjA0MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Dark workspace laptop yellow lights (Ideal for Hero background overlay)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1709625862266-014ef072fd93?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjB0ZWNoJTIwYWJzdHJhY3QlMjBkYXJrfGVufDB8fHx8MTc4MzIyMjA0MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract dark minimal background for CTA or pricing sections"
+      }
+    ],
+    "course_thumbnails": [
+      {
+        "url": "https://images.unsplash.com/photo-1753998943228-73470750c597?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwzfHxzb2Z0d2FyZSUyMGNvZGUlMjBkYXJrJTIwdGhlbWV8ZW58MHx8fHwxNzgzMjIyMDU0fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Software code screen, use as course thumbnail 1"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1773349807434-374473797148?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGNvZGUlMjBkYXJrJTIwdGhlbWV8ZW58MHx8fHwxNzgzMjIyMDU0fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Computer monitor code in dark room, use as course thumbnail 2"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1729556744916-9e684b7abdd1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwzfHxkYXJrJTIwd29ya3NwYWNlJTIwbGFwdG9wJTIweWVsbG93JTIwbGlnaHRzfGVufDB8fHx8MTc4MzIyMjA0MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Dark aesthetic table with warm light, use as course thumbnail 3"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1698151256842-e658014ea99a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwyfHxkYXJrJTIwd29ya3NwYWNlJTIwbGFwdG9wJTIweWVsbG93JTIwbGlnaHRzfGVufDB8fHx8MTc4MzIyMjA0MXww&ixlib=rb-4.1.0&q=85",
+        "description": "Dark desk with lamp, use as course thumbnail 4"
+      }
+    ],
+    "testimonials": [
+      {
+        "url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4MzE4NTkzNnww&ixlib=rb-4.1.0&q=85",
+        "description": "Smiling woman portrait for testimonial"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4MzE4NTkzNnww&ixlib=rb-4.1.0&q=85",
+        "description": "Man portrait for testimonial"
+      },
+      {
+        "url": "https://images.pexels.com/photos/31869537/pexels-photo-31869537.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Elegant portrait confident woman"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4MzE4NTkzNnww&ixlib=rb-4.1.0&q=85",
+        "description": "Man in white v-neck"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "CRITICAL: Inject `<link href=\"https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@800,500,700,400,900&display=swap\" rel=\"stylesheet\">` and Manrope from Google Fonts into `index.html`.",
+    "Strictly follow the Dark Theme & Yellow Accent archetype.",
+    "Use pure HTML/Tailwind for the landing page for full design freedom and organic layouts.",
+    "Use Shadcn UI components heavily modified for the Dashboard and Admin views (cards, tables, dialogs, forms).",
+    "All interactive elements MUST have `data-testid` attribute (e.g., `data-testid='login-submit-button'`).",
+    "Ensure high contrast: always use yellow `#FACC15` sparingly for primary actions to maximize conversion.",
+    "Use Framer Motion for scroll reveals on the landing page, keep dashboard animations extremely subtle.",
+    "For the Video Player Page, ensure the layout is a dense 'Control Room' grid: Main video spans 3 cols, lesson list spans 1 col.",
+    "Never use generic placeholder URLs. Use the provided Unsplash media URLs."
+  ]
+}
